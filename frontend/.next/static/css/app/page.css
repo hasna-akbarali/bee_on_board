@@ -1,0 +1,157 @@
+/*!***************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./app/page.module.css ***!
+  \***************************************************************************************************************************************************************************************************************************************************************/
+.page_root__AhT91 {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hero */
+.page_hero__7KFOs {
+  text-align: center;
+  padding: 4rem 2rem 2.5rem;
+  background: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.page_bigEmoji__e8RwS {
+  font-size: 3.5rem;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.page_heroTitle__ixXIp {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #161616;
+  margin: 0 0 0.75rem 0;
+}
+
+.page_heroSubtitle__ZW2Yq {
+  font-size: 1.0625rem;
+  color: #525252;
+  margin: 0 auto;
+  max-width: 560px;
+  line-height: 1.6;
+}
+
+/* Portals */
+.page_portals__AUOY3 {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  max-width: 960px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+  width: 100%;
+}
+
+.page_portalCard__TKvzO {
+  flex: 1 1;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.page_portalDivider__7twjx {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1.5rem;
+  color: #8d8d8d;
+  font-size: 0.875rem;
+  flex-shrink: 0;
+}
+
+.page_portalIconWrap__l8zwK {
+  width: 52px;
+  height: 52px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.page_portalIconWrap__l8zwK[data-role="newhire"] {
+  background: #d0e2ff;
+  color: #0043ce;
+}
+
+.page_portalIconWrap__l8zwK[data-role="hr"] {
+  background: #d9fbfb;
+  color: #007d79;
+}
+
+.page_portalTitle__8WZh4 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #161616;
+  margin: 0 0 0.75rem 0;
+}
+
+.page_portalDesc__4L4Ps {
+  font-size: 0.9375rem;
+  color: #525252;
+  line-height: 1.6;
+  margin: 0 0 1.25rem 0;
+}
+
+.page_portalFeatures__btZ__ {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.75rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.page_portalFeatures__btZ__ li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  color: #393939;
+}
+
+.page_checkIcon__gVKKb {
+  color: #24a148;
+  flex-shrink: 0;
+}
+
+.page_portalActions__z34D3 {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+/* Footer */
+.page_footer__F3MD0 {
+  margin-top: auto;
+  text-align: center;
+  padding: 1.5rem;
+  border-top: 1px solid #e0e0e0;
+  font-size: 0.8125rem;
+  color: #8d8d8d;
+}
+
+.page_footer__F3MD0 p {
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 720px) {
+  .page_portals__AUOY3 {
+    flex-direction: column;
+  }
+
+  .page_portalDivider__7twjx {
+    padding: 1rem 0;
+  }
+}
+

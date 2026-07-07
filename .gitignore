@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment
+.env
+
+# Node
+node_modules/
+
+# VS Code
+.vscode/
+
+# Chroma
+chroma_db/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db

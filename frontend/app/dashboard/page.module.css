@@ -1,0 +1,124 @@
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid #e0e0e0;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.pageTitle {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #161616;
+  margin: 0 0 0.2rem 0;
+}
+
+.pageSubtitle {
+  font-size: 0.9375rem;
+  color: #6f6f6f;
+  margin: 0;
+}
+
+/* Progress summary */
+.progressBar {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.progressLeft {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.progressHeading {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #161616;
+  margin: 0 0 0.25rem 0;
+}
+
+.progressStats {
+  font-size: 0.9375rem;
+  color: #525252;
+  margin: 0 0 0.75rem 0;
+}
+
+.categoryPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+}
+
+/* Task groups */
+.taskGroups {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.categorySection {
+  /* intentionally no extra wrapper styling — TaskCards handle their own borders */
+}
+
+.categoryHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.categoryTitle {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #525252;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* Empty state */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.emptyEmoji {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.emptyTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #161616;
+  margin: 0 0 0.5rem 0;
+}
+
+.emptyText {
+  font-size: 0.9375rem;
+  color: #6f6f6f;
+  margin: 0;
+}
+
+/* Loading */
+.loadingWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 6rem 2rem;
+  color: #525252;
+}

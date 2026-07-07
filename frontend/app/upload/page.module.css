@@ -1,0 +1,90 @@
+.pageHeader {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.pageTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #161616;
+  margin: 0 0 0.5rem 0;
+}
+
+.pageSubtitle {
+  font-size: 1rem;
+  color: #6f6f6f;
+  margin: 0;
+}
+
+.tabContent {
+  padding: 2rem 0;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 560px;
+}
+
+.submitButton {
+  margin-top: 0.5rem;
+}
+
+.resultCard {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #defbe6;
+  border: 1px solid #42be65;
+  border-radius: 4px;
+}
+
+.resultTitle {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: #198038;
+  margin: 0 0 0.5rem 0;
+}
+
+.resultText {
+  font-size: 0.9375rem;
+  color: #161616;
+  margin: 0 0 0.75rem 0;
+}
+
+.resultLink {
+  color: #0f62fe;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 0.9375rem;
+}
+
+.resultLink:hover {
+  text-decoration: underline;
+}
+
+.notificationWrapper {
+  margin-top: 1.5rem;
+}
+
+.loadingWrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  color: #525252;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  background: #e8f4fd;
+  color: #0f62fe;
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}

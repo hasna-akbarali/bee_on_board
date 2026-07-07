@@ -1,0 +1,94 @@
+/*!**********************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./app/upload/page.module.css ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************/
+.page_pageHeader__BlfzQ {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.page_pageTitle__wj2yM {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #161616;
+  margin: 0 0 0.5rem 0;
+}
+
+.page_pageSubtitle__i_pht {
+  font-size: 1rem;
+  color: #6f6f6f;
+  margin: 0;
+}
+
+.page_tabContent__uf8Ey {
+  padding: 2rem 0;
+}
+
+.page_formGroup__78LQ0 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 560px;
+}
+
+.page_submitButton__EUMbI {
+  margin-top: 0.5rem;
+}
+
+.page_resultCard__z4ddm {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #defbe6;
+  border: 1px solid #42be65;
+  border-radius: 4px;
+}
+
+.page_resultTitle__E5b0l {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: #198038;
+  margin: 0 0 0.5rem 0;
+}
+
+.page_resultText__DzQ2x {
+  font-size: 0.9375rem;
+  color: #161616;
+  margin: 0 0 0.75rem 0;
+}
+
+.page_resultLink__5mbFH {
+  color: #0f62fe;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 0.9375rem;
+}
+
+.page_resultLink__5mbFH:hover {
+  text-decoration: underline;
+}
+
+.page_notificationWrapper__h4tSx {
+  margin-top: 1.5rem;
+}
+
+.page_loadingWrapper__j_ez_ {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  color: #525252;
+}
+
+.page_badge__yrG89 {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  background: #e8f4fd;
+  color: #0f62fe;
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+

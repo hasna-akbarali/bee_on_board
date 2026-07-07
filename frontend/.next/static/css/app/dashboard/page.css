@@ -1,0 +1,191 @@
+/*!**************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./components/TaskCard.module.css ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************/
+.TaskCard_card__bPl_G {
+  margin-bottom: 0.75rem;
+  transition: box-shadow 0.15s ease;
+  border-left: 3px solid transparent;
+}
+
+.TaskCard_card__bPl_G:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.TaskCard_completed__o7McF {
+  opacity: 0.65;
+  border-left-color: #42be65;
+}
+
+.TaskCard_header__Fm1KY {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.TaskCard_checkbox__tzrJO {
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
+
+.TaskCard_content__BxH6e {
+  flex: 1 1;
+  min-width: 0;
+}
+
+.TaskCard_title__OOdGF {
+  margin: 0 0 0.25rem 0;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.TaskCard_boldTitle__foBqE {
+  font-weight: 600;
+  color: #161616;
+}
+
+.TaskCard_doneTitle__BbLQK {
+  font-weight: 400;
+  color: #6f6f6f;
+  text-decoration: line-through;
+}
+
+.TaskCard_description__7TjW7 {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: #6f6f6f;
+  line-height: 1.5;
+}
+
+.TaskCard_tag__f5Ii1 {
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
+
+/*!*************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./app/dashboard/page.module.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************/
+.page_pageHeader__aPi9v {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid #e0e0e0;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.page_pageTitle__y1V61 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #161616;
+  margin: 0 0 0.2rem 0;
+}
+
+.page_pageSubtitle__lhwgw {
+  font-size: 0.9375rem;
+  color: #6f6f6f;
+  margin: 0;
+}
+
+/* Progress summary */
+.page_progressBar__QtDS0 {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.page_progressLeft__VE8o_ {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.page_progressHeading__7_aCK {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #161616;
+  margin: 0 0 0.25rem 0;
+}
+
+.page_progressStats__txiRB {
+  font-size: 0.9375rem;
+  color: #525252;
+  margin: 0 0 0.75rem 0;
+}
+
+.page_categoryPills__UqcQq {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+}
+
+/* Task groups */
+.page_taskGroups__Y2Z3p {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.page_categorySection__lDXYz {
+  /* intentionally no extra wrapper styling — TaskCards handle their own borders */
+}
+
+.page_categoryHeader__bvBoS {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.page_categoryTitle__OLoVt {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #525252;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* Empty state */
+.page_emptyState__GExgx {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.page_emptyEmoji__QG4Lb {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.page_emptyTitle__eAMVG {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #161616;
+  margin: 0 0 0.5rem 0;
+}
+
+.page_emptyText__1x_B0 {
+  font-size: 0.9375rem;
+  color: #6f6f6f;
+  margin: 0;
+}
+
+/* Loading */
+.page_loadingWrapper__dkQUf {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 6rem 2rem;
+  color: #525252;
+}
+
